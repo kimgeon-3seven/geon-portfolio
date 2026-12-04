@@ -163,6 +163,7 @@ nav a:hover { text-decoration: underline; color: var(--hero-text); }
 .project-body a { padding-top: .8rem; margin-top: auto; font-size: .9rem; font-weight: 750; }
 .tools-grid { border-block: 1px solid var(--line); padding-block: 1.5rem; gap: 1.25rem 2rem; }
 .tools-grid h2 { font-size: clamp(1.45rem, 2.6vw, 1.85rem); margin-bottom: .65rem; }
+#skills h3 { margin-block: .95rem .25rem; font-size: 1.12rem; }
 .skills-list > div, .experience > div { padding-block: .38rem; }
 .skills-list dt, .experience dt { font-weight: 750; }
 .skills-list dt span { color: var(--blue); font-size: .875rem; }
